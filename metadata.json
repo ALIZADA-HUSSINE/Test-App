@@ -1,0 +1,6 @@
+{
+  "name": "ExamForge",
+  "description": "Offline AI-free academic examination generation platform with Persian, Dari, and English document intelligence, knowledge graphs, 5-level calibration, and 10-stage validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

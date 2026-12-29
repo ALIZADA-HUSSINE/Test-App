@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ExamForge</string>
+    <string name="app_tagline">Offline Academic Examination Intelligence</string>
+    <string name="offline_badge_label">100% OFFLINE ENGINE</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_analysis">Analysis</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_results">Results</string>
+    <string name="action_import_pdf">Import PDF</string>
+    <string name="action_import_image">Import Page Image</string>
+    <string name="action_paste_text">Paste Textbook</string>
+    <string name="action_load_corpus">Load Test Corpus</string>
+    <string name="action_build_exam">Build Exam</string>
+    <string name="action_start_exam">Start Examination</string>
+    <string name="action_submit_exam">Submit Exam</string>
+    <string name="action_review_questions">Review Questions</string>
+    <string name="action_report_question">Report Issue</string>
+    <string name="action_engine_hub">Offline Engine</string>
+    <string name="error_pdf_empty">No extractable text layer was detected. This appears to be a scanned PDF — use OCR Import or paste verified transcript text.</string>
+    <string name="error_invalid_input">Please enter textbook title and sufficient academic content (at least 120 characters).</string>
+</resources>
